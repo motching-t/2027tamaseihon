@@ -22,3 +22,6 @@ https://motching-t.github.io/2027tamaseihon/
 
 https://sites.google.com/view/2027tamaseihon
 
+更新が反映されない: ブラウザのスーパーリロード（Ctrl+Shift+R / Cmd+Shift+R）を試す。
+
+
