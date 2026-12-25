@@ -2,3 +2,23 @@ function doGet() {
   return HtmlService.createHtmlOutputFromFile('index')
     .setTitle('ページタイトル');
 }
+
+
+motching-t/2027tamaseihon
+
+
+3. GitHub Pagesを有効化する
+GitHubのリポジトリ画面で Settings → 左メニューの Pages を開く。
+
+Build and deployment の Source で Deploy from a branch を選択。
+
+Branch を main、フォルダを / (root) にして Save。
+
+
+https://<ユーザー名>.github.io/<リポジトリ名>/
+
+https://motching-t.github.io/2027tamaseihon/
+
+
+https://sites.google.com/view/2027tamaseihon
+
